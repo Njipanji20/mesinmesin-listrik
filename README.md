@@ -1,0 +1,2 @@
+# mesinmesin-listrik
+minggu pertama
